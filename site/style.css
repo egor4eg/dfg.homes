@@ -496,3 +496,15 @@ footer { background:#eee9e2; line-height:1.7; margin-top:0; }
 .contact-actions { max-width:420px; grid-template-columns:repeat(auto-fit,minmax(105px,1fr)); }
 .contact-action { gap:6px; white-space:nowrap; }
 .messenger-icon { display:block; flex:0 0 18px; width:18px; height:18px; }
+
+.more-work { padding-block:56px 0; }
+.project-case { grid-column:1 / -1; min-width:0; }
+.project-case summary { width:fit-content; min-height:44px; padding:10px 16px; border:1px solid #b4a99b; border-radius:6px; cursor:pointer; font-weight:600; }
+.project-case summary:hover, .project-case[open] summary { background:var(--surface-warm); }
+.project-case-copy { margin:24px 0; }
+.project-case .project-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
+@media(max-width:700px) {
+ .more-work { padding-top:36px; }
+ .project-case { margin-top:20px; }
+ .project-case .project-gallery { grid-template-columns:1fr; }
+}

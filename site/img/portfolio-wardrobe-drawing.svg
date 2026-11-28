@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="850" viewBox="0 0 920 850">
   <defs>
     <pattern id="section-hatch" width="9" height="9" patternUnits="userSpaceOnUse">
-      <path d="M-2 2l4-4m-2 11 9-9m-2 11 4-4" fill="none" stroke="#595450" stroke-width=".7"/>
+      <path d="M-2 2l4-4m-2 11 9-9m-2 11 4-4" fill="none" stroke="#595450" stroke-opacity=".18" stroke-width=".7"/>
     </pattern>
   </defs>
-  <g fill="none" stroke="#595450" stroke-opacity=".28" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="#595450" stroke-opacity=".16" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <!-- Confirmat and its counterbore -->
     <g transform="translate(65 63) rotate(-6)">
       <path d="M18 17l24 2 13 12h32l7-4 113 2 20 11-21 11-112 1-7-4H55L42 59l-23 1z M23 26l18 1 10 12-10 13H23 M27 35l9-4 8 8-7 10-10-4z"/>
@@ -51,7 +51,7 @@
       <path d="M7 1v135m-6-135h13m-13 135h13m-7-126 4-9m-4 125 4 10 M61 144v23m119-23v23m-119-8h42m34 0h43 M79 52q-25-17-35-14m7 4-7-4 7-4"/>
     </g>
   </g>
-  <g fill="#595450" fill-opacity=".36" font-family="'Segoe Print','Comic Sans MS',cursive" font-style="italic" font-size="19">
+  <g fill="#595450" fill-opacity=".22" font-family="'Segoe Print','Comic Sans MS',cursive" font-style="italic" font-size="19">
     <text x="77" y="47" transform="rotate(-7 77 47)">конфирмат 7 × 50</text>
     <text x="176" y="136" font-size="14" transform="rotate(-7 176 136)">50</text>
     <text x="380" y="80" transform="rotate(-4 380 80)">саморез по дереву</text>

@@ -367,12 +367,12 @@ body.modal-open { overflow:hidden; }
   inset:0 -12px;
   background-color:#f8f5ef;
   background-image:
-    url("img/portfolio-wardrobe-drawing.svg"),
+    url("img/portfolio-wardrobe-drawing.svg?v=e927bd3cedd6"),
     linear-gradient(rgba(161, 80, 65, .12) 1px, transparent 1px),
     linear-gradient(90deg, rgba(161, 80, 65, .12) 1px, transparent 1px),
     linear-gradient(rgba(161, 80, 65, .055) 1px, transparent 1px),
     linear-gradient(90deg, rgba(161, 80, 65, .055) 1px, transparent 1px);
-  background-size:clamp(100px, 16vw, 192px) auto, 80px 80px, 80px 80px, 16px 16px, 16px 16px;
+  background-size:clamp(112px, 19vw, 245px) auto, 80px 80px, 80px 80px, 16px 16px, 16px 16px;
   background-position:right 16px top 12px, 0 0, 0 0, 0 0, 0 0;
   background-repeat:no-repeat, repeat, repeat, repeat, repeat;
   pointer-events:none;

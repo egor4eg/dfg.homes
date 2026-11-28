@@ -1,11 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="192" height="182" viewBox="0 0 192 182">
-  <g fill="none" stroke="#795049" opacity=".22" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M39 33h82v124H39z M43 37h74v116H43z M80 37v116 M43 61h74 M43 116h74 M84 89v11 M76 89v11 M121 33l25-16v124l-25 16 M39 33l25-16h82 M64 17v16"/>
-    <path d="M39 162v13m82-13v13M39 171h26m30 0h26m-78-3-4 3 4 3m74-6 4 3-4 3 M34 33H15m19 124H15m5-124v48m0 28v48m-3-120 3-4 3 4m-6 116 3 4 3-4"/>
-    <path stroke-dasharray="2 4" d="M80 26v132"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="245" height="205" viewBox="0 0 245 205">
+  <g fill="none" stroke="#55504a" opacity=".24" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 47q45-1 87 0l-1 124q-40 1-86 0z M54 51h78l1 115H54z M92 51l-1 115 M54 77l78-1 M54 127l78 1 M96 97v10 M87 97l-1 10 M137 47l24-15-1 123-24 16 M50 47l24-16 87 1"/>
+    <path opacity=".5" stroke-width=".6" d="M49 46l89 2m-87 122 87 2m0-125-1 125M75 30l89 2m-31 45-80 2m39-27v113"/>
+    <path stroke-dasharray="2 4" d="M91 40l1 131"/>
+    <path d="M49 177v13m88-13v13m-88-5 30 1m25 0 33-1m-84-3-4 3 4 3m80-6 4 3-4 3 M44 47H28m16 124H28m5-124-1 49m0 22 1 53m-3-120 3-4 3 4m-6 116 3 4 3-4"/>
+    <path d="M55 32q-12 4-9 17m-4-6 4 6 3-6 M163 87q-18-3-33-11m6-1-6 1 3 5 M173 139q-22 10-36 2m6-2-6 2 4 5"/>
+    <path opacity=".55" d="M168 145l18-2m-16 5 22-3"/>
   </g>
-  <g fill="#795049" opacity=".31" font-family="monospace" font-size="9" text-anchor="middle">
-    <text x="80" y="174">1400</text>
-    <text x="20" y="95" transform="rotate(-90 20 95)">2100</text>
+  <g fill="#55504a" opacity=".33" font-family="'Segoe Print','Comic Sans MS',cursive" font-style="italic" font-size="9">
+    <text x="84" y="189" transform="rotate(-4 84 189)">1400</text>
+    <text x="34" y="115" transform="rotate(-88 34 115)">2100</text>
+    <text x="52" y="24" transform="rotate(-5 52 24)">проверить зазор</text>
+    <text x="166" y="84" transform="rotate(4 166 84)">полку выше?</text>
+    <text x="174" y="136" transform="rotate(-6 174 136)">добор по месту</text>
   </g>
 </svg>

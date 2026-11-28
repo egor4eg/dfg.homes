@@ -498,6 +498,7 @@ footer { background:#eee9e2; line-height:1.7; margin-top:0; }
 .messenger-icon { display:block; flex:0 0 18px; width:18px; height:18px; }
 
 .more-work { padding-block:56px 0; }
+.more-work .featured-project + .featured-project { margin-top:clamp(36px,5vw,56px); }
 .project-case-summary { list-style:none; cursor:pointer; }
 .project-case-summary::-webkit-details-marker { display:none; }
 .project-case-summary .project-copy > span { display:block; }

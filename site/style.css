@@ -365,13 +365,16 @@ body.modal-open { overflow:hidden; }
   position:absolute;
   z-index:-1;
   inset:0 -12px;
-  background-color:#f5f5f0;
+  background-color:#f8f5ef;
   background-image:
-    linear-gradient(rgba(74, 99, 115, .10) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(74, 99, 115, .10) 1px, transparent 1px),
-    linear-gradient(rgba(74, 99, 115, .045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(74, 99, 115, .045) 1px, transparent 1px);
-  background-size:80px 80px, 80px 80px, 16px 16px, 16px 16px;
+    url("img/portfolio-wardrobe-drawing.svg"),
+    linear-gradient(rgba(161, 80, 65, .12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(161, 80, 65, .12) 1px, transparent 1px),
+    linear-gradient(rgba(161, 80, 65, .055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(161, 80, 65, .055) 1px, transparent 1px);
+  background-size:clamp(100px, 16vw, 192px) auto, 80px 80px, 80px 80px, 16px 16px, 16px 16px;
+  background-position:right 16px top 12px, 0 0, 0 0, 0 0, 0 0;
+  background-repeat:no-repeat, repeat, repeat, repeat, repeat;
   pointer-events:none;
 }
 .photo-hint { position:absolute; bottom:14px; right:14px; padding:7px 12px; border-radius:4px; background:rgba(255,255,255,.94); color:#222; font-size:12px; }

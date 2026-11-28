@@ -365,6 +365,7 @@ body.modal-open { overflow:hidden; }
   position:absolute;
   z-index:-1;
   inset:0 -12px;
+  opacity:.55;
   background-color:#f8f5ef;
   background-image:
     url("img/portfolio-wardrobe-drawing.svg?v=e4ae3406236c"),

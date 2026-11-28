@@ -16,7 +16,7 @@ def main():
     marker = "    <!-- include:featured-works -->\n"
 
     pages = {}
-    for name in ("index.html", "works.html"):
+    for name in ("index.html", "custom.html"):
         template = (source / name).read_text(encoding="utf-8")
         if template.count(marker) != 1:
             raise SystemExit(f"{name}: expected exactly one featured works include")

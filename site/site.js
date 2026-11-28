@@ -172,24 +172,28 @@ const modal = document.getElementById('callback-modal');
 const photoLinks = [...document.querySelectorAll('a[data-gallery]')];
 const viewer = document.getElementById('photo-viewer');
 if (viewer && photoLinks.length) {
-  if (photoLinks.length < 2) viewer.querySelector('.viewer-navigation').hidden = true;
+  const navigation = viewer.querySelector('.viewer-navigation');
+  let activePhotos = [];
   let photoIndex = 0;
   let photoTrigger = null;
   function displayPhoto(index) {
-    photoIndex = (index + photoLinks.length) % photoLinks.length;
-    const link = photoLinks[photoIndex];
+    photoIndex = (index + activePhotos.length) % activePhotos.length;
+    const link = activePhotos[photoIndex];
     const image = document.getElementById('photo-full');
     image.src = link.href;
     image.alt = link.dataset.caption;
     document.getElementById('photo-caption').textContent = link.dataset.caption;
-    document.getElementById('photo-count').textContent = `${photoIndex + 1} / ${photoLinks.length}`;
+    document.getElementById('photo-count').textContent = `${photoIndex + 1} / ${activePhotos.length}`;
   }
-  photoLinks.forEach((link, index) => {
+  photoLinks.forEach((link) => {
     link.addEventListener('click', (event) => {
       if (!viewer.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       photoTrigger = link;
-      displayPhoto(index);
+      const group = link.closest('[data-gallery-group]');
+      activePhotos = photoLinks.filter((photo) => photo.closest('[data-gallery-group]') === group);
+      navigation.hidden = activePhotos.length < 2;
+      displayPhoto(activePhotos.indexOf(link));
       viewer.showModal();
       document.body.classList.add('image-open');
     });

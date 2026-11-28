@@ -367,14 +367,14 @@ body.modal-open { overflow:hidden; }
   inset:0 -12px;
   background-color:#f8f5ef;
   background-image:
-    url("img/portfolio-wardrobe-drawing.svg?v=e927bd3cedd6"),
+    url("img/portfolio-wardrobe-drawing.svg?v=cfd6e1b20877"),
     linear-gradient(rgba(161, 80, 65, .12) 1px, transparent 1px),
     linear-gradient(90deg, rgba(161, 80, 65, .12) 1px, transparent 1px),
     linear-gradient(rgba(161, 80, 65, .055) 1px, transparent 1px),
     linear-gradient(90deg, rgba(161, 80, 65, .055) 1px, transparent 1px);
-  background-size:clamp(112px, 19vw, 245px) auto, 80px 80px, 80px 80px, 16px 16px, 16px 16px;
-  background-position:right 16px top 12px, 0 0, 0 0, 0 0, 0 0;
-  background-repeat:no-repeat, repeat, repeat, repeat, repeat;
+  background-size:clamp(620px, 100%, 1060px) auto, 80px 80px, 80px 80px, 16px 16px, 16px 16px;
+  background-position:center top, 0 0, 0 0, 0 0, 0 0;
+  background-repeat:repeat-y, repeat, repeat, repeat, repeat;
   pointer-events:none;
 }
 .photo-hint { position:absolute; bottom:14px; right:14px; padding:7px 12px; border-radius:4px; background:rgba(255,255,255,.94); color:#222; font-size:12px; }

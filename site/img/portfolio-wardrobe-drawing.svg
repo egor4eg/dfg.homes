@@ -1,17 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="245" height="205" viewBox="0 0 245 205">
-  <g fill="none" stroke="#55504a" opacity=".24" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M50 47q45-1 87 0l-1 124q-40 1-86 0z M54 51h78l1 115H54z M92 51l-1 115 M54 77l78-1 M54 127l78 1 M96 97v10 M87 97l-1 10 M137 47l24-15-1 123-24 16 M50 47l24-16 87 1"/>
-    <path opacity=".5" stroke-width=".6" d="M49 46l89 2m-87 122 87 2m0-125-1 125M75 30l89 2m-31 45-80 2m39-27v113"/>
-    <path stroke-dasharray="2 4" d="M91 40l1 131"/>
-    <path d="M49 177v13m88-13v13m-88-5 30 1m25 0 33-1m-84-3-4 3 4 3m80-6 4 3-4 3 M44 47H28m16 124H28m5-124-1 49m0 22 1 53m-3-120 3-4 3 4m-6 116 3 4 3-4"/>
-    <path d="M55 32q-12 4-9 17m-4-6 4 6 3-6 M163 87q-18-3-33-11m6-1-6 1 3 5 M173 139q-22 10-36 2m6-2-6 2 4 5"/>
-    <path opacity=".55" d="M168 145l18-2m-16 5 22-3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="850" viewBox="0 0 920 850">
+  <defs>
+    <pattern id="section-hatch" width="9" height="9" patternUnits="userSpaceOnUse">
+      <path d="M-2 2l4-4m-2 11 9-9m-2 11 4-4" fill="none" stroke="#595450" stroke-width=".7"/>
+    </pattern>
+  </defs>
+  <g fill="none" stroke="#595450" stroke-opacity=".28" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Confirmat and its counterbore -->
+    <g transform="translate(65 63) rotate(-6)">
+      <path d="M18 17l24 2 13 12h32l7-4 113 2 20 11-21 11-112 1-7-4H55L42 59l-23 1z M23 26l18 1 10 12-10 13H23 M27 35l9-4 8 8-7 10-10-4z"/>
+      <path d="M94 26l8 27m4-26 8 26m4-26 8 26m4-26 8 26m4-26 8 26m4-26 8 26m4-26 8 25m4-25 8 25m4-25 8 24m4-22 7 18"/>
+      <path d="M19 72v25m208-42v42M19 90h92m25 0h91m-199-5-9 5 9 4m190-9 9 5-9 4 M5 40h226" stroke-width="1"/>
+      <path d="M18 16l25 1 13 12m40 25 111-2 21-11" stroke-width=".65"/>
+    </g>
+    <!-- Screw and end view -->
+    <g transform="translate(387 100) rotate(17)">
+      <path d="M0 18h30l15 10h116l27 11-26 12H45L30 62H1z M2 35l22 1 9 6-10 6H1 M52 25l9 28m6-28 9 28m6-28 9 28m6-28 9 28m6-28 9 28m6-28 9 28m6-28 9 28m6-25 8 21"/>
+      <path d="M-9 40h204m-186 22-1 8 24-1 14-13" stroke-width=".7" stroke-dasharray="5 4"/>
+      <circle cx="229" cy="40" r="24"/><path d="M224 26h9v10h10v8h-10v10h-9V44h-10v-8h10z"/>
+    </g>
+    <!-- Wardrobe elevation and depth -->
+    <g transform="translate(690 30) rotate(3)">
+      <path d="M44 42h124l-2 202H43z M49 48l113-1v191H49z M106 48v190 M49 86l112-1 M49 181l112 1 M98 134v15m16-15v15 M168 42l27-20-1 198-28 24 M44 42l28-20h123z"/>
+      <path d="M42 39l126 2m-2 205-125-1m8-157 112-2 M102 34v211" stroke-width=".7"/>
+      <path d="M43 251v27m125-27v27m-124-9h46m34 0h43m-116-4-7 4 7 4m110-8 7 4-7 4 M35 42H19m16 202H19m5-202v88m0 31v83"/>
+      <path d="M86 11q-5 13-13 18m3-6-3 6 6-1"/>
+    </g>
+    <!-- Section through a side panel and shelf -->
+    <g transform="translate(146 315) rotate(-4)">
+      <path d="M21 0h33v180H21z M54 64h183v34H54z" fill="url(#section-hatch)"/>
+      <path d="M24 3l26 1v174M55 64l183-1v36l-184 1 M61 70h172v23H61z M32 78h96l19 4-20 6H32z M14 83h141" stroke-width="1"/>
+      <path d="M21 185v23m34-23v23m-34-9h34m-29-4-5 4 5 4m24-8 5 4-5 4 M194 47q19-20 37-8m-6-7 6 7-8 2 M157 126q-11-22-29-32m6-2-6 2 4 6"/>
+    </g>
+    <!-- Drill marks and hinge cup -->
+    <g transform="translate(481 335) rotate(5)">
+      <path d="M1 13l145 1-1 132L0 145z M9 21h129v117H8z" stroke-width="1"/>
+      <circle cx="83" cy="79" r="32"/><circle cx="83" cy="79" r="29" stroke-width=".65"/>
+      <circle cx="27" cy="50" r="4"/><circle cx="27" cy="109" r="4"/>
+      <path d="M42 79h82m-41-47v94 M144 55l31-9 40 2v60l-40 1-30-12m20-34h33v31h-33z M151 145v24m-149-19v20m1-9h55m31 0h60" stroke-width="1"/>
+      <path d="M-33 67q24-21 63-18m-7-5 7 5-8 4"/>
+    </g>
+    <!-- Exploded edge banding section -->
+    <g transform="translate(645 607) rotate(-7)">
+      <path d="M20 25l153-2 47 30-158 2z M62 55l158-2-1 34-157 2z M20 25l42 30v34L20 60z" fill="url(#section-hatch)"/>
+      <path d="M63 96l158-2-1 9-157 2z M92 110v18m-4-6 4-6 4 6m83-13v18m-4-6 4-6 4 6 M36 8q33-6 53 8m-8 0h8l-4-6"/>
+    </g>
+    <!-- Bracket drilling and hand measurements -->
+    <g transform="translate(76 643) rotate(5)">
+      <path d="M18 1h43v98h119v37L18 135z M24 8h30v97h119v24H24z"/>
+      <circle cx="39" cy="36" r="8"/><circle cx="39" cy="76" r="8"/><circle cx="90" cy="115" r="7"/><circle cx="144" cy="115" r="7"/>
+      <path d="M7 1v135m-6-135h13m-13 135h13m-7-126 4-9m-4 125 4 10 M61 144v23m119-23v23m-119-8h42m34 0h43 M79 52q-25-17-35-14m7 4-7-4 7-4"/>
+    </g>
   </g>
-  <g fill="#55504a" opacity=".33" font-family="'Segoe Print','Comic Sans MS',cursive" font-style="italic" font-size="9">
-    <text x="84" y="189" transform="rotate(-4 84 189)">1400</text>
-    <text x="34" y="115" transform="rotate(-88 34 115)">2100</text>
-    <text x="52" y="24" transform="rotate(-5 52 24)">проверить зазор</text>
-    <text x="166" y="84" transform="rotate(4 166 84)">полку выше?</text>
-    <text x="174" y="136" transform="rotate(-6 174 136)">добор по месту</text>
+  <g fill="#595450" fill-opacity=".36" font-family="'Segoe Print','Comic Sans MS',cursive" font-style="italic" font-size="19">
+    <text x="77" y="47" transform="rotate(-7 77 47)">конфирмат 7 × 50</text>
+    <text x="176" y="136" font-size="14" transform="rotate(-7 176 136)">50</text>
+    <text x="380" y="80" transform="rotate(-4 380 80)">саморез по дереву</text>
+    <text x="458" y="222" transform="rotate(4 458 222)">засверлить сначала?</text>
+    <text x="703" y="45" transform="rotate(-6 703 45)">оставить зазор</text>
+    <text x="793" y="303" font-size="15">1400</text>
+    <text x="714" y="200" font-size="15" transform="rotate(-90 714 200)">2100</text>
+    <text x="127" y="305" transform="rotate(-6 127 305)">разрез А—А</text>
+    <text x="287" y="438" transform="rotate(5 287 438)">полка 18 мм</text>
+    <text x="484" y="315" transform="rotate(6 484 315)">чашка петли Ø35</text>
+    <text x="439" y="528" transform="rotate(-4 439 528)">сверить отступ от края</text>
+    <text x="189" y="611" transform="rotate(-9 189 611)">угол крепления</text>
+    <text x="368" y="748" transform="rotate(-6 368 748)">снять размер по месту</text>
+    <text x="650" y="594" transform="rotate(-6 650 594)">кромка 2 мм</text>
+    <text x="709" y="772" transform="rotate(-3 709 772)">добор подогнать</text>
   </g>
 </svg>
